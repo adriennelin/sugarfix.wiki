@@ -1,9 +1,12 @@
-# Welcome to the yelp-clone wiki!
+Welcome to the yelp clone wiki!
 
 ## Yelp Clone Proposal
-* MVP List
-* Database Schema
-* Routes
-* Sample State
-* Component Hierarchy
-* Wireframes
+
+Yelp Clone Heroku (pending)
+
+* [MVP List] (mvp-list)
+* [Database Schema] (schema)
+* [Routes] (routes)
+* [Sample State] (sample-state)
+* [Component Hierarchy] (component-hierarchy)
+* [Wireframes] (wireframes)
