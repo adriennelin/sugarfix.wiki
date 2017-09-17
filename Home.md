@@ -4,9 +4,9 @@ Welcome to the yelp clone wiki!
 
 Yelp Clone Heroku (pending)
 
-* [MVP List] (mvp-list)
-* [Database Schema] (schema)
-* [Routes] (routes)
-* [Sample State] (sample-state)
-* [Component Hierarchy] (component-hierarchy)
-* [Wireframes] (wireframes)
+* [MVP List](MVP-List)
+* [Database Schema](Schema)
+* [Routes](Routes)
+* [Sample State](Sample-State)
+* [Component Hierarchy](Component-Hierarchy)
+* [Wireframes](Wireframes)
