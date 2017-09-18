@@ -3,35 +3,58 @@
 ## Functional Component Hierarchy
 + `Root`
   + `App`
-    + `HeaderContainer`
-      + `SearchBar`
-      + `NavBar`
-    + `MainBody` (all other components rendered here)
+    + `NavBar`
+    + `MainPage` (all other components rendered here)
     + `Footer`
 
-## Browse Businesses, Filters
-+ `FilterContainer`
-  + `FilterBar`
+## NavBar
++ `NavBar`
+  + Components:
+     + `SearchBarContainer` + `SearchBar`
+        + State: 
+
+## Business Index
++ Route: `/#/city`
++ `FilterBarContainer` + `FilterBar`
 + `BusinessPageContainer`
-  + `BusinessIndexContainer`
-    + `BusinessIndex`
+  + `BusinessIndexContainer` + `BusinessIndex`
+    + Components:
       + `BusinessIndexItem`
+         + State: `business[:id]`
   + `GoogleMapContainer`
-    + `MapHeader`
-    + `Map`
+    + Components:
+      + `MapHeader`
+        + State: `business[:id]`
+      + `Map`
+        + State: `business[:id]`
 
 ## Business Show
-+ `BusinessContentContainer`
-  + `BusinessHeader`
-  + `GoogleMap`
-  + `BusinessPhotos`
++ Route: `/#/biz/:bizId`
++ `BusinessContentContainer` + `BusinessContent`
+  + Components:
+    + `BusinessHeader`
+      + State: `business[:id]`
+    + `GoogleMap`
+      + State: `business[:id]`
+    + `BusinessPhotos`
+      + State: `business[:id]`
 + `BusinessMainContainer`
-  + `ReviewsIndexContainer`
-    + `ReviewsIndex`
-    + `ReviewIndexItem`
-  + `SidebarContainer`
-    + `BusinessSummary`
+  + `ReviewsIndexContainer` + `ReviewsIndex`
+    + Components:
+      + `ReviewIndexItem`
+        + State: `reviews[:id]`
+  + `SidebarContainer` + `SideBar`
+    + Components:
+      + `BusinessSummary` - split into further components
+        + State: `business[:id]`
+
+## Review Form
++ Routes: `/#/reviews/new` + `/#/reviews/:reviewId/edit`
++ `ReviewFormContainer` + `ReviewForm`
+  + State: `reviews[:id]`, `users[:id]`, `ui`, `errors.reviewForm`
 
 ## Session Form
-+ `SessionFormContainer`
-  + `SessionForm`
++ Routes: `/#/login` and `/#/signup`
++ `SessionFormContainer` + `SessionForm`
+  + State: `errors.login`
+
