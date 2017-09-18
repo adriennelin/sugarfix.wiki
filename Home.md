@@ -1,8 +1,8 @@
-Welcome to the yelp clone wiki!
+Welcome to the Sweets of SF wiki. Sweets of SF is a Yelp clone, built on react/redux and ruby on rails.
 
-## Yelp Clone Proposal
+## Sweets of SF Proposal
 
-Yelp Clone Heroku (pending)
+Sweets of SF Heroku (pending)
 
 * [MVP List](MVP-List)
 * [Database Schema](Schema)
