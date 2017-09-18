@@ -1,4 +1,5 @@
 ## Minimal Viable Product Features
+Sweets of SF, a Yelp clone, is a restaurant review site that allows users to search for local dessert shops and read user generated business reviews and photos.
 
 ### 1. New account creation, login, and guest/demo login
 ### 2. A production README
