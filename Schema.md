@@ -6,12 +6,14 @@
 | ------------ |:--------:| --------------------------|
 | `id`         | integer  | not null, primary key
 | `name`       | string   | not null, indexed 
+| `img_url`    | string   | 
 | `address`    | string   | not null                  
+| `cross_streets` | string   |
 | `phone`      | string   |
 | `site_url`   | string   |
+| `categories` | string   | not null, indexed, preset types - bakery, ice cream, bubble tea
 | `hours`      | string   |
 | `cost`       | string   | not null |
-| `type`       | string   | preset types - bakery, ice cream, bubble tea
 | `created_at` | datetime |
 | `updated_at` | datetime |
 
@@ -21,8 +23,7 @@
 | ------------- |:--------:| --------------------------|
 | `id`          | integer  | not null, primary key
 | `name`        | string   | not null, indexed
-| `email`       | string   | not null, indexed, unique 
-| `current_city`| string   | not null                  
+| `email`       | string   | not null, indexed, unique                 
 | `img_url`     | string   |
 | `password_digest` | string   | not null
 | `session_token`| string  | not null, unique
