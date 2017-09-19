@@ -50,8 +50,12 @@
 
 ## Review Form
 + Routes: `/#/reviews/new` + `/#/reviews/:reviewId/edit`
-+ `ReviewFormContainer` + `ReviewForm`
++ `ReviewMainContainer`
+  + `ReviewFormContainer` + `ReviewForm` + `ReviewFormHeader`
   + State: `reviews[:id]`, `users[:id]`, `ui`, `errors.reviewForm`
++ `PastReviewsSidebarContainer` + `PastReviewsSidebar`
+  + Components: `PastReviewItem`
+    + State: `business[:id]
 
 ## Session Form
 + Routes: `/#/login` and `/#/signup`
