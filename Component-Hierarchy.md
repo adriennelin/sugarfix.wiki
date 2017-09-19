@@ -55,7 +55,7 @@
   + State: `reviews[:id]`, `users[:id]`, `ui`, `errors.reviewForm`
 + `PastReviewsSidebarContainer` + `PastReviewsSidebar`
   + Components: `PastReviewItem`
-    + State: `business[:id]
+    + State: `business[:id]`
 
 ## Session Form
 + Routes: `/#/login` and `/#/signup`
