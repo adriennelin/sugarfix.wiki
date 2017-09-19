@@ -14,6 +14,6 @@
 
 ***
 ## Review Form
-[Full page](https://raw.githubusercontent.com/adriennelin/yelp-clone/master/wiki/review_show.png)
+[Full page](https://raw.githubusercontent.com/adriennelin/yelp-clone/master/wiki/review_form.png)
 ![review form wireframe](https://github.com/adriennelin/yelp-clone/blob/master/wiki/review_form.png)
 
