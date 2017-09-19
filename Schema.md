@@ -11,6 +11,7 @@
 | `site_url`   | string   |
 | `hours`      | string   |
 | `cost`       | string   | not null |
+| `type`       | string   | preset types - bakery, ice cream, bubble tea
 | `created_at` | datetime |
 | `updated_at` | datetime |
 
