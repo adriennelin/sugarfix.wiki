@@ -1,8 +1,8 @@
-Welcome to the Sweets of SF wiki. Sweets of SF is a Yelp clone, built on react/redux and ruby on rails.
+SugaxFix is a Yelp clone, built on react/redux and ruby on rails.
 
-## Sweets of SF Proposal
+## SugarFix Proposal
 
-Sweets of SF Heroku (pending)
+SugarFix Heroku (pending)
 
 * [MVP List](MVP-List)
 * [Database Schema](Schema)
