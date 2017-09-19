@@ -23,7 +23,6 @@
 | ------------- |:--------:| --------------------------|
 | `id`          | integer  | not null, primary key
 | `name`        | string   | not null, indexed               
-| `img_url`     | string   |
 | `password_digest` | string   | not null
 | `session_token`| string  | not null, unique
 | `created_at`  | datetime |
@@ -37,7 +36,8 @@
 | `body`        | text     | not null                
 | `rating`      | integer  | not null
 | `biz_id`      | integer  | not_null, indexed, foreign key
-| `user_id`     | integer  | not_null, indexed, foreign key
+| `reviewer_name`| text  | not_null
+| `reviewer_img` | text  | 
 | `created_at`  | datetime |
 | `updated_at`  | datetime |
 
