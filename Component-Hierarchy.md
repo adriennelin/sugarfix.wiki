@@ -14,7 +14,7 @@
         + State: 
 
 ## Business Index
-+ Route: `/#/SF`
++ Route: `/#/businesses`
 + `FilterBarContainer` + `FilterBar`
 + `BusinessPageContainer`
   + `BusinessIndexContainer` + `BusinessIndex`
