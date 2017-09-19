@@ -14,7 +14,7 @@
         + State: 
 
 ## Business Index
-+ Route: `/#/city`
++ Route: `/#/SF`
 + `FilterBarContainer` + `FilterBar`
 + `BusinessPageContainer`
   + `BusinessIndexContainer` + `BusinessIndex`
@@ -29,7 +29,7 @@
         + State: `business[:id]`
 
 ## Business Show
-+ Route: `/#/biz/:bizId`
++ Route: `/#/businesses/:businessId`
 + `BusinessContentContainer` + `BusinessContent`
   + Components:
     + `BusinessHeader`
