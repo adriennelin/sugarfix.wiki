@@ -9,9 +9,10 @@
 
 ## NavBar
 + `NavBar`
-  + Components:
-     + `SearchBarContainer` + `SearchBar`
-        + State: 
+    + `SearchBarContainer` + `SearchBar`
+       + State: 
+    + `UserButtonContainer` + `UserButton`
+       + State: `currentUser`
 
 ## Business Index
 + Route: `/#/businesses`
@@ -62,5 +63,5 @@
 ## Session Form
 + Routes: `/#/login` and `/#/signup`
 + `SessionFormContainer` + `SessionForm`
-  + State: `errors.login`
+  + State: `loggedIn`, `errors`
 
