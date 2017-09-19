@@ -1,7 +1,7 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/city` - browse businesses by city, map
++ `/SF` - browse businesses in SF, map
 + `/businesses/:businessId` - business page (details & review index)
 + `/businesses/:businessId/newreview`- create new review from business page
 + `/reviews/:reviewId/edit` - edit review
