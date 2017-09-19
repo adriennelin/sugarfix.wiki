@@ -5,6 +5,7 @@
   + `Reviews`
   + `Photos`
 + `UI`
++ `Errors`
 + `Session`
 
 ## Yelp Sample State
@@ -114,13 +115,14 @@
   },
   ui: {
     loading: true/false
-  },
+  }
   session: {
     currentUser: null,
-    errors: {
+  }  
+  errors: {
       session: ["Invalid credentials"]
-    }
   }
+ 
  [BONUS feature only] users: {
       7: {
         id: 7,
