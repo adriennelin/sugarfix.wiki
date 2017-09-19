@@ -22,8 +22,7 @@
 | column name   | data type| details                   |
 | ------------- |:--------:| --------------------------|
 | `id`          | integer  | not null, primary key
-| `name`        | string   | not null, indexed
-| `email`       | string   | not null, indexed, unique                 
+| `name`        | string   | not null, indexed               
 | `img_url`     | string   |
 | `password_digest` | string   | not null
 | `session_token`| string  | not null, unique
