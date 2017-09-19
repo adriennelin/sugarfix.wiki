@@ -17,50 +17,83 @@
       1: {
         id: 1,
         name: "Boba Guys",
+        image_url: "https://s3-media4.fl.yelpcdn.com/bphoto/bobaguys.jpg"
         address: "1002 16th St, San Francisco, CA 94107",
-        phone: "(415) 967-2622",
+        cross_streets: "Connecticut St & Daggett St"
+        phone: "+14159672622",
         site_url: "bobaguys.com",
-        hours: ?
-        cost: "$"
-      },
+        price: "$",
+        rating: 4.5,
+        categories: ["dessert", "boba tea"]
+        hours:{
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 0,
+            "start": "1730"
+          },
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 1,
+            "start": "1730"
+          },
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 2,
+            "start": "1730"
+          },
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 3,
+            "start": "1730"
+          },
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 4,
+            "start": "1730"
+          },
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 5,
+            "start": "1730"
+          },
+          {
+            "is_overnight": false,
+            "end": "2200",
+            "day": 6,
+            "start": "1730"
+          }
+        }
       2: {
         id: 2,
         name: "Mr. and Mrs. Miscellaneous",
+        image_url: "https://s3-media4.fl.yelpcdn.com/bphoto/mrmrs.jpg"
         address: "699 22nd St, San Francisco, CA 94107",
-        phone: "(415) 970-0750",
-        hours: ?
-        cost: "$"
+        phone: "+14159700750",
+        price: "$", 
+        rating: 4.5,
+        categories: ["dessert", "ice cream"]
       },
     },
-    users: {
-      7: {
-        id: 7,
-        name: "Adrienne L.",
-        email: "adrienne@gmail.com",
-        current_city: "San Francisco",
-        img_url: "www.headshot.com"
-      }
-      8: {
-        id: 8
-        name: "Jerry L.",
-        email: "jerry@gmail.com",
-        current_city: "San Francisco",
-      },
-    }
     reviews: {
       15: {
         id: 15,
         body: "Best ice cream in the city!",
         rating: 5,
         biz_id: 2,
-        user_id: 7
+        reviewer_name: 'Adrienne L.',
       }
       18: {
         id: 18,
         body: "I'm addicted to their strawberry matcha latte.",
         rating: 4,
         biz_id: 1,
-        reviewer_id: 8  
+        reviewer_name: 'Adrienne L.'  
       },
     }
     photos: {
@@ -83,13 +116,24 @@
   ui: {
     loading: true/false
   },
-  errors: {
-    login: ["Incorrect email or password"],
-    signup: [?]
-  },
   session: {
-    id: 10,
-    email: "justin@gmail.com"
+    currentUser: null,
+    errors: login/signup?
   }
+ [BONUS feature only] users: {
+      7: {
+        id: 7,
+        name: "Adrienne L.",
+        email: "adrienne@gmail.com",
+        current_city: "San Francisco",
+        img_url: "www.headshot.com"
+      }
+      8: {
+        id: 8
+        name: "Jerry L.",
+        email: "jerry@gmail.com",
+        current_city: "San Francisco",
+      },
+    }
 }
 ```
