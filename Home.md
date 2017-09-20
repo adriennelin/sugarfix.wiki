@@ -1,7 +1,7 @@
-SugaxFix is a Yelp clone, built on node.js and ruby on rails.
+SugaxFix is a dessert themed Yelp clone, built on node.js and ruby on rails.
 
 ## SugarFix Proposal
-Hosted on [Heroku](https://sugarfix-yelp-clone.herokuapp.com/#/)
+Get your SugarFix! - [Heroku](https://sugarfix-yelp-clone.herokuapp.com/#/) demo
 
 * [MVP List](MVP-List)
 * [Database Schema](Schema)
