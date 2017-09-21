@@ -15,7 +15,7 @@
        + State: `currentUser`
 
 ## Business Index
-+ Route: `/#/businesses`
++ Route: `/#/`
 + `FilterBarContainer` + `FilterBar`
 + `BusinessPageContainer`
   + `BusinessIndexContainer` + `BusinessIndex`
