@@ -1,7 +1,7 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/businesses` - browse all businesses, map
++ `/` - business index, map
 + `/businesses/:businessId` - business page (details & review index)
 + `/businesses/:businessId/newreview`- create new review from business page
 + `/reviews/:reviewId/edit` - edit review
@@ -10,6 +10,7 @@
 ## API Endpoints
 ### `businesses`
 + `GET /api/businesses` - returns businesses by search filters
++ `GET /api/businesses/:id - returns business with :id
 + `POST /api/businesses` - create new business
 + `PATCH /api/businesses/:id` - edit business
 
@@ -29,4 +30,4 @@
 + `DELETE /api/session` - log out
 
 ### `users`
-+ `POST /api/users` - sign up
++ `POST /api/user` - sign up
