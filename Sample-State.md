@@ -5,8 +5,9 @@
   + `Reviews`
   + `Photos`
 + `UI`
-+ `Errors`
 + `Session`
++ `Errors`
+
 
 ## Yelp Sample State
 
@@ -19,12 +20,13 @@
         name: "Boba Guys",
         image_url: "https://s3-media4.fl.yelpcdn.com/bphoto/bobaguys.jpg"
         address: "1002 16th St, San Francisco, CA 94107",
-        cross_streets: "Connecticut St & Daggett St"
+        cross_streets: "Connecticut St & Daggett St",
+        neighborhood: "Potrero Hill"
         phone: "+14159672622",
         site_url: "bobaguys.com",
         price: "$",
         rating: 4.5,
-        categories: ["dessert", "boba tea"]
+        category: "boba tea"
         hours:{
           {
             "is_overnight": false,
@@ -77,7 +79,7 @@
         phone: "+14159700750",
         price: "$", 
         rating: 4.5,
-        categories: ["dessert", "ice cream"]
+        category: "ice cream"
       },
     },
     reviews: {
