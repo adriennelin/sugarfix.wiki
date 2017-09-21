@@ -10,7 +10,7 @@
 ## API Endpoints
 ### `businesses`
 + `GET /api/businesses` - returns businesses by search filters
-+ `GET /api/businesses/:id - returns business with :id
++ `GET /api/businesses/:id` - returns business with :id
 + `POST /api/businesses` - create new business
 + `PATCH /api/businesses/:id` - edit business
 
