@@ -9,6 +9,7 @@
 | `img_url`    | string   | 
 | `address`    | string   | not null                  
 | `cross_streets` | string   |
+| `neighborhood`  | string |
 | `phone`      | string   |
 | `site_url`   | string   |
 | `category`   | string   | not null, indexed
