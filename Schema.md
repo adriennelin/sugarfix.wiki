@@ -11,9 +11,10 @@
 | `cross_streets` | string   |
 | `phone`      | string   |
 | `site_url`   | string   |
-| `categories` | string   | not null, indexed, preset types - bakery, ice cream, bubble tea
+| `category`   | string   | not null, indexed
+| `rating`     | float    | not null, indexed
 | `hours`      | string   |
-| `cost`       | string   | not null |
+| `cost`       | string   | not null, indexed |
 | `created_at` | datetime |
 | `updated_at` | datetime |
 
