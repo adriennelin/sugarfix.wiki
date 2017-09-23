@@ -12,10 +12,12 @@
 | `neighborhood`  | string |
 | `phone`      | string   |
 | `site_url`   | string   |
+| `menu_url`   | string   |
 | `category`   | string   | not null, indexed
 | `rating`     | float    | not null, indexed
-| `hours`      | string   |
 | `cost`       | string   | not null, indexed |
+| `hours`      | string   |
+| `health_score` | integer |
 | `created_at` | datetime |
 | `updated_at` | datetime |
 
