@@ -24,53 +24,20 @@
         neighborhood: "Potrero Hill"
         phone: "+14159672622",
         site_url: "bobaguys.com",
+        menu_url: ""
         price: "$",
         rating: 4.5,
-        category: "boba tea"
-        hours:{
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 0,
-            "start": "1730"
-          },
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 1,
-            "start": "1730"
-          },
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 2,
-            "start": "1730"
-          },
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 3,
-            "start": "1730"
-          },
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 4,
-            "start": "1730"
-          },
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 5,
-            "start": "1730"
-          },
-          {
-            "is_overnight": false,
-            "end": "2200",
-            "day": 6,
-            "start": "1730"
-          }
+        category: "Bubble Tea"
+        hours: 'Mon, Closed,
+                Tue, 9:00 am - 7:00 pm,
+                Wed, 9:00 am - 7:00 pm,
+                Thu, 9:00 am - 7:00 pm,
+                Fri, 9:00 am - 7:00 pm,
+                Sat, 12:00 pm - 8:00 pm,
+                Sun, 12:00 pm - 6:00 pm',
+        health_score: 90
         }
+
       2: {
         id: 2,
         name: "Mr. and Mrs. Miscellaneous",
