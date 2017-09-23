@@ -28,13 +28,13 @@
         price: "$",
         rating: 4.5,
         category: "Bubble Tea"
-        hours: 'Mon, Closed,
+        hours: "Mon, Closed,
                 Tue, 9:00 am - 7:00 pm,
                 Wed, 9:00 am - 7:00 pm,
                 Thu, 9:00 am - 7:00 pm,
                 Fri, 9:00 am - 7:00 pm,
                 Sat, 12:00 pm - 8:00 pm,
-                Sun, 12:00 pm - 6:00 pm',
+                Sun, 12:00 pm - 6:00 pm ",
         health_score: 90
         }
 
