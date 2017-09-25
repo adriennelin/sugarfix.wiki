@@ -16,7 +16,7 @@
 | `category`   | string   | not null, indexed
 | `rating`     | float    | not null, indexed
 | `cost`       | string   | not null, indexed |
-| `hours`      | string   |
+| `hours`      | string   | not null
 | `health_score` | integer |
 | `created_at` | datetime |
 | `updated_at` | datetime |
