@@ -40,8 +40,8 @@
 | `body`        | text     | not null                
 | `rating`      | integer  | not null
 | `biz_id`      | integer  | not_null, indexed, foreign key
-| `reviewer_name`| text  | not_null
-| `reviewer_img` | text  | 
+| `reviewer_name`| string  | not_null
+| `reviewer_img` | string  | 
 | `created_at`  | datetime |
 | `updated_at`  | datetime |
 
