@@ -46,7 +46,14 @@
         phone: "+14159700750",
         price: "$", 
         rating: 4.5,
-        category: "ice cream"
+        category: "ice cream",
+        hours: "Mon, Closed,
+                Tue, Closed,
+                Wed, 11:30 am - 6:00 pm,
+                Thu, 11:30 am - 6:00 pm,
+                Fri, 11:30 am - 6:00 pm,
+                Sat, 11:30 am - 6:00 pm,
+                Sun, 11:30 am - 5:00 pm",
       },
     },
     reviews: {
