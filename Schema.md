@@ -42,6 +42,7 @@
 | `biz_id`      | integer  | not_null, indexed, foreign key
 | `reviewer_name`| string  | not_null
 | `reviewer_img` | string  | 
+| `review_photos`| text |
 | `created_at`  | datetime |
 | `updated_at`  | datetime |
 
