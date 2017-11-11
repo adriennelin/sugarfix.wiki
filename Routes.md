@@ -9,7 +9,7 @@
 
 ## API Endpoints
 ### `businesses`
-+ `GET /api/businesses` - returns businesses by search filters
++ `GET /api/businesses` - returns all businesses
 + `GET /api/businesses/:id` - returns business with :id
 + `POST /api/businesses` - create new business
 + `PATCH /api/businesses/:id` - edit business
@@ -20,10 +20,8 @@
 + `PATCH /api/reviews/:id` - edit review
 + `DELETE /api/reviews/:id` - delete review
 
-### `photos`
-+ `GET /api/photos` - returns photos (filtered by `biz_id`)
-+ `POST /api/photos` - add photo to current business page
-+ `DELETE /api/photos/:photoId` - delete photo
+### `search`
++ `GET /api/omnisearch` - search businesses and reviews
 
 ### `session`
 + `POST /api/session` - log in
